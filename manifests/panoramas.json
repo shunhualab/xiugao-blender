@@ -1,0 +1,62 @@
+[
+  {
+    "id": "court-preview",
+    "samples": 96,
+    "style": "DLSS 5 Natural",
+    "passes": 1,
+    "file": "docs/gallery/court-preview.webp",
+    "width": 3840,
+    "height": 2160,
+    "sha256": "8ab3d9487f1c5cc7b2bbe0fa858407d19043a21e6ae81fc08b295bcb18aa97e6"
+  },
+  {
+    "id": "square-preview",
+    "samples": 96,
+    "style": "DLSS 5 Natural",
+    "passes": 1,
+    "file": "docs/gallery/square-preview.webp",
+    "width": 3840,
+    "height": 2160,
+    "sha256": "a538fa1d935410d3a786701f1e7be8d3277d4ae931d75c446a5371fc9b3cd6d9"
+  },
+  {
+    "id": "court",
+    "samples": 96,
+    "style": "DLSS 5 Natural",
+    "passes": 1,
+    "file": "docs/gallery/court.webp",
+    "width": 8192,
+    "height": 4096,
+    "sha256": "93d518c3f1214a02087b66737a2ad8ef569df73d1b024d3f2be96f0ec7b2dc29",
+    "tiles": [
+      3,
+      2
+    ],
+    "cube": {
+      "file": "docs/gallery/court-cube.webp",
+      "width": 7680,
+      "height": 5120,
+      "sha256": "06675de0bcfaf1e1c86c823a81816b05ad2ea0c02a33384be001eb7255127c38"
+    }
+  },
+  {
+    "id": "square",
+    "samples": 96,
+    "style": "DLSS 5 Natural",
+    "passes": 1,
+    "file": "docs/gallery/square.webp",
+    "width": 8192,
+    "height": 4096,
+    "sha256": "2aa1ecdb6c0bf6256729e844f7abcad86cbc38b2831c612e7f0393ef84301ff7",
+    "tiles": [
+      3,
+      2
+    ],
+    "cube": {
+      "file": "docs/gallery/square-cube.webp",
+      "width": 7680,
+      "height": 5120,
+      "sha256": "37da3eaa835a7e47d063f6e808627159137cfda39bb098c8760f8a110a7e0201"
+    }
+  }
+]

@@ -1,0 +1,163 @@
+<!doctype html>
+<!--
+[INPUT]: 本地 gallery 的 4K 航拍、地面封面、8K 经纬图和两份交互脚本。
+[OUTPUT]: 展示七幅摄影和两个全景机位。页尾提供版权声明。
+[POS]: GitHub Pages 与离线浏览共用的展览入口。
+[PROTOCOL]: Update this header on change, then check AGENTS.md
+-->
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101211">
+  <title>秀山高级中学 · Xiushan Through the Lens</title>
+  <meta name="description" content="从南门到梅江，在 Blender 重建的重庆市秀山高级中学校中，浏览七幅 4K 航拍，在内院与雕塑广场环视 360°。">
+  <meta property="og:title" content="秀山高级中学 · Xiushan Through the Lens">
+  <meta property="og:description" content="七幅 4K 空中摄影，两处可环视的 8K 地面全景。">
+  <meta property="og:image" content="gallery/A09.webp">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="exhibit.css">
+  <script defer src="exhibit.js"></script>
+  <script defer src="panorama.js"></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="open" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="orbit" viewBox="0 0 32 24"><path d="M7 15c-3-1-5-2.6-5-4.5C2 7 8 5 16 5s14 2 14 5.5S24 16 16 16h-5m4-4-4 4 4 4"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></symbol>
+  </svg>
+  <header class="mast wrap">
+    <a href="#top" class="brand"><img src="mark.svg" alt="" width="44" height="30">秀高影像志</a>
+    <nav aria-label="展览导航">
+      <a href="#prints">航拍摄影</a>
+      <a href="#panoramas">360° 全景</a>
+      <a href="#project">项目手记</a>
+      <a href="#source" class="source-link" data-repo><svg><use href="#code"/></svg><span>建模源码</span><svg><use href="#external"/></svg></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <a href="gallery/A09.webp" class="cover" data-shot="A09" data-title="从南望去" data-meta="112 m  ·  29 mm" aria-label="放大封面，从南望去">
+        <img id="hero-photo" src="gallery/A09.webp" fetchpriority="high" width="3840" height="2160" alt="南侧高空望向图书馆、教学楼和梅江岸边的体育场">
+      </a>
+      <div class="hero-content wrap">
+        <div class="headline">
+          <p class="location"><span></span>重庆 · 秀山<i></i>BLENDER 3D</p>
+          <h1 id="title">秀山高级中学</h1>
+          <p class="subtitle" lang="en">Xiushan Through the Lens</p>
+          <a class="browse" href="#prints"><svg><use href="#arrow"/></svg>浏览影集 <span>4K</span></a>
+        </div>
+        <div class="transport" role="group" aria-label="封面摄影">
+          <button class="round previous" aria-label="上一幅封面"><svg><use href="#arrow"/></svg></button>
+          <div class="counter" aria-live="polite"><span id="ordinal">01</span><i></i>07</div>
+          <button class="round next" aria-label="下一幅封面"><svg><use href="#arrow"/></svg></button>
+          <button class="round enlarge" aria-label="放大当前摄影"><svg><use href="#open"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section class="chapter wrap" id="prints" aria-labelledby="prints-title">
+      <div class="heading">
+        <h2 id="prints-title">航拍摄影</h2><em lang="en">Aerial Stills</em>
+        <span class="line"></span><small>BLENDER <b>／</b> CYCLES</small>
+      </div>
+      <div class="collection">
+        <figure>
+          <a href="gallery/A32.webp" data-shot="A32" data-title="校门以内" data-meta="72 m  ·  32 mm">
+            <img src="gallery/A32.webp" width="3840" height="2160" loading="lazy" decoding="async" alt="南门上方，校道环抱迎宾广场，正中是图书馆">
+          </a>
+          <figcaption><b>A32</b>校门以内<span lang="en">South Gate</span></figcaption>
+        </figure>
+        <figure>
+          <a href="gallery/A26.webp" data-shot="A26" data-title="五座院落" data-meta="240 m  ·  24 mm">
+            <img src="gallery/A26.webp" width="3840" height="2160" loading="lazy" decoding="async" alt="垂直俯视图书馆、五座教学楼院落和雕塑广场">
+          </a>
+          <figcaption><b>A26</b>五座院落<span lang="en">Five Courtyards</span></figcaption>
+        </figure>
+        <figure>
+          <a href="gallery/A30.webp" data-shot="A30" data-title="屋顶的光" data-meta="80 m  ·  34 mm">
+            <img src="gallery/A30.webp" width="3840" height="2160" loading="lazy" decoding="async" alt="教学楼橙色角塔与铺满光伏板的屋面">
+          </a>
+          <figcaption><b>A30</b>屋顶的光<span lang="en">Light on the Roofs</span></figcaption>
+        </figure>
+        <figure>
+          <a href="gallery/A29.webp" data-shot="A29" data-title="看台与穹顶" data-meta="108 m  ·  29 mm">
+            <img src="gallery/A29.webp" width="3840" height="2160" loading="lazy" decoding="async" alt="斜阳穿过西看台，把一片阴影投在绿茵场上">
+          </a>
+          <figcaption><b>A29</b>看台与穹顶<span lang="en">Stadium &amp; Dome</span></figcaption>
+        </figure>
+        <figure>
+          <a href="gallery/A04.webp" data-shot="A04" data-title="楼前逆光" data-meta="54 m  ·  33 mm">
+            <img src="gallery/A04.webp" width="3840" height="2160" loading="lazy" decoding="async" alt="从东北侧望向楼顶校名，逆光勾出弧形楼体">
+          </a>
+          <figcaption><b>A04</b>楼前逆光<span lang="en">Against the Light</span></figcaption>
+        </figure>
+        <figure>
+          <a href="gallery/A17.webp" data-shot="A17" data-title="梅江转弯处" data-meta="215 m  ·  24 mm">
+            <img src="gallery/A17.webp" width="3840" height="2160" loading="lazy" decoding="async" alt="山谷中的校园，梅江在看台身后转过一个弯">
+          </a>
+          <figcaption><b>A17</b>梅江转弯处<span lang="en">The Bend in the River</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="chapter wrap" id="panoramas" aria-labelledby="pano-title">
+      <div class="heading"><h2 id="pano-title">360° 全景</h2><em lang="en">On the Ground</em><span class="line"></span><small>8K · 拖动环视</small></div>
+      <div class="collection">
+        <figure>
+          <a href="gallery/court.webp" data-pano="court" data-title="教学楼内院">
+            <img src="gallery/court-preview.webp" alt="四面围合的教学楼内院和花坛" width="3840" height="2160" loading="lazy" decoding="async">
+            <span class="orbit"><svg><use href="#orbit"/></svg>360°</span>
+          </a>
+          <figcaption><b>01</b>教学楼内院<span lang="en">Courtyard</span></figcaption>
+        </figure>
+        <figure>
+          <a href="gallery/square.webp" data-pano="square" data-title="雕塑广场">
+            <img src="gallery/square-preview.webp" alt="从广场西侧看中心雕塑与教学楼" width="3840" height="2160" loading="lazy" decoding="async">
+            <span class="orbit"><svg><use href="#orbit"/></svg>360°</span>
+          </a>
+          <figcaption><b>02</b>雕塑广场<span lang="en">Sculpture Plaza</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="chapter wrap" id="project" aria-labelledby="project-title">
+      <div class="heading"><h2 id="project-title">项目手记</h2><em lang="en">Field Notes</em><span class="line"></span></div>
+      <div class="notes">
+        <p class="quote">从南门向北望去，图书馆的弧顶挡住了中庭。再升高一些，五座院落一一露出来，梅江也从看台后面绕了出来。</p>
+        <div>
+          <p>这组影像来自重庆市秀山高级中学校的独立三维复原。以中心雕塑为原点，用 Python 在 Blender 中搭建楼群、树木和谷地。校外建筑与校园活动按场景推定。</p>
+          <p>七幅航拍和两幅地面封面以 3840 × 2160 渲染。两幅全景以 8192 × 4096 渲染。全部采用 Cycles，采样上限为 96。后期通过 BlenDLSS 5 的 GPU 接口调用 NR Media UI RTX40 运行库，每幅应用一次 DLSS 5 Natural。</p>
+          <details id="source"><summary>重建工程与素材署名</summary>
+            <p>32 个航拍机位，3 条航线。高度以雕塑地面为零点。公开版沿用楼体与镜头，按建筑和道路净距程序化补植，树位与展片有差异。</p>
+            <p>地形取自 <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen Terrain Tiles</a>（USGS、NOAA，见<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">数据署名</a>）。地类由 © ESA WorldCover project 2021 v200 裁剪转换，采用 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。扫描材质来自 <a href="https://polyhaven.com/">Poly Haven</a>（CC0）。标题使用 <a href="OFL.txt">Noto Serif SC</a>。</p>
+            <p>展览编排参考 w1379 的 <a href="https://w1379.com/works/edinburgh/" lang="en">Edinburgh Through the Lens</a>。本作品为独立复原。</p>
+            <p class="links"><a href="../README.md" data-file="README.md">构建说明 ↗</a><a href="../src/campus.py" data-file="src/campus.py">建模源码 ↗</a><a href="../THIRD_PARTY.md" data-file="THIRD_PARTY.md">完整署名 ↗</a><a href="../LICENSE.md" data-file="LICENSE.md">完整许可 ↗</a></p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>Xiushan Through the Lens</span><a href="rights.html">版权与使用条款 · 禁止商用</a><a href="#top">回到顶部 ↑</a></footer>
+  <dialog id="viewer" aria-label="影像浏览">
+    <button class="round close" autofocus aria-label="关闭"><svg><use href="#cross"/></svg></button>
+    <div class="stage">
+      <img id="print" alt="" draggable="false" hidden>
+      <div id="panorama" aria-label="拖动或使用方向键环视，使用加减键缩放" tabindex="0" hidden><div id="cube"></div></div>
+    </div>
+    <div class="viewer-bar">
+      <div class="caption" aria-live="polite"><strong id="object-title"></strong><span id="specs"></span></div>
+      <div class="actions" id="photos" hidden>
+        <button class="round previous" aria-label="上一幅"><svg><use href="#arrow"/></svg></button>
+        <button class="round next" aria-label="下一幅"><svg><use href="#arrow"/></svg></button>
+      </div>
+      <div class="actions" id="look" hidden>
+        <button class="round" id="less" aria-label="缩小全景">−</button>
+        <button class="round" id="reset" aria-label="恢复初始视角">↺</button>
+        <button class="round" id="more" aria-label="放大全景">+</button>
+      </div>
+      <a class="round" id="original" href="gallery/A09.webp" target="_blank" rel="noopener" aria-label="在新标签打开原文件"><svg><use href="#external"/></svg></a>
+    </div>
+  </dialog>
+</body>
+</html>

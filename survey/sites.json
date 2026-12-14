@@ -1,0 +1,276 @@
+{
+  "buildings": [
+    {
+      "id": "T01",
+      "name_zh": "经世楼与图书馆主楼",
+      "center_blender_xy": [
+        0.0,
+        -50.2
+      ]
+    },
+    {
+      "id": "T02",
+      "name_zh": "教学楼 A区（西翼院落）",
+      "center_blender_xy": [
+        -110.0,
+        -14.0
+      ]
+    },
+    {
+      "id": "T03",
+      "name_zh": "教学楼 B区（中左回字楼）",
+      "center_blender_xy": [
+        -61.0,
+        -28.0
+      ]
+    },
+    {
+      "id": "T04",
+      "name_zh": "教学楼 D区（中右回字楼）",
+      "center_blender_xy": [
+        63.0,
+        -28.0
+      ]
+    },
+    {
+      "id": "T05",
+      "name_zh": "教学楼 E区（最东回字楼）",
+      "center_blender_xy": [
+        140.0,
+        10.0
+      ]
+    },
+    {
+      "id": "T06",
+      "name_zh": "D区-E区空中连廊桥",
+      "center_blender_xy": [
+        101.0,
+        -6.0
+      ]
+    },
+    {
+      "id": "A01",
+      "name_zh": "卓越楼（行政办公综合楼）",
+      "center_blender_xy": [
+        0.0,
+        82.4
+      ]
+    },
+    {
+      "id": "A02",
+      "name_zh": "卓越楼中央玻璃中庭",
+      "center_blender_xy": [
+        0.0,
+        88.0
+      ]
+    },
+    {
+      "id": "A03",
+      "name_zh": "学术报告厅（大礼堂）",
+      "center_blender_xy": [
+        84.0,
+        124.0
+      ]
+    },
+    {
+      "id": "S01",
+      "name_zh": "400米标准田径运动场与环形看台",
+      "center_blender_xy": [
+        -98.0,
+        272.0
+      ]
+    },
+    {
+      "id": "S01b",
+      "name_zh": "体育场西看台悬挑大屋盖",
+      "center_blender_xy": [
+        -163.0,
+        272.0
+      ]
+    },
+    {
+      "id": "S02",
+      "name_zh": "秀山体育馆（穹顶馆）",
+      "center_blender_xy": [
+        -25.0,
+        428.0
+      ]
+    },
+    {
+      "id": "S03",
+      "name_zh": "三联跨风雨篮球馆（2021后新建）",
+      "center_blender_xy": [
+        24.0,
+        215.0
+      ]
+    },
+    {
+      "id": "S04",
+      "name_zh": "体育场东侧辅助体育馆",
+      "center_blender_xy": [
+        22.0,
+        305.0
+      ]
+    },
+    {
+      "id": "S05",
+      "name_zh": "体育场西北景观水池广场",
+      "center_blender_xy": [
+        -172.0,
+        428.0
+      ]
+    },
+    {
+      "id": "S06",
+      "name_zh": "校园西侧室外篮球排球场群",
+      "center_blender_xy": [
+        -248.0,
+        -50.0
+      ]
+    },
+    {
+      "id": "S07",
+      "name_zh": "体育场西南健身球场与小广场",
+      "center_blender_xy": [
+        -175.0,
+        138.0
+      ]
+    },
+    {
+      "id": "D01",
+      "name_zh": "学生宿舍北1号楼",
+      "center_blender_xy": [
+        -260.0,
+        76.0
+      ]
+    },
+    {
+      "id": "D02",
+      "name_zh": "学生宿舍北2号楼",
+      "center_blender_xy": [
+        -260.0,
+        52.0
+      ]
+    },
+    {
+      "id": "D03",
+      "name_zh": "学生宿舍南1号楼",
+      "center_blender_xy": [
+        -258.0,
+        -32.0
+      ]
+    },
+    {
+      "id": "D04",
+      "name_zh": "学生宿舍南2号楼",
+      "center_blender_xy": [
+        -258.0,
+        -54.0
+      ]
+    },
+    {
+      "id": "D05",
+      "name_zh": "学生宿舍南3号楼",
+      "center_blender_xy": [
+        -258.0,
+        -76.0
+      ]
+    },
+    {
+      "id": "D06",
+      "name_zh": "师生食堂与生活服务中心",
+      "center_blender_xy": [
+        -234.0,
+        -148.0
+      ]
+    },
+    {
+      "id": "D07",
+      "name_zh": "西区蝶形公寓A",
+      "center_blender_xy": [
+        -388.0,
+        22.0
+      ]
+    },
+    {
+      "id": "D08",
+      "name_zh": "西区蝶形公寓B",
+      "center_blender_xy": [
+        -335.0,
+        32.0
+      ]
+    },
+    {
+      "id": "D09",
+      "name_zh": "西区蝶形公寓C",
+      "center_blender_xy": [
+        -382.0,
+        -32.0
+      ]
+    },
+    {
+      "id": "D10",
+      "name_zh": "西区蝶形公寓D",
+      "center_blender_xy": [
+        -330.0,
+        -25.0
+      ]
+    },
+    {
+      "id": "D11",
+      "name_zh": "西北侧条形宿舍楼",
+      "center_blender_xy": [
+        -292.0,
+        112.0
+      ]
+    },
+    {
+      "id": "P01",
+      "name_zh": "中心雕塑广场（坐标原点 0,0）",
+      "center_blender_xy": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "P02",
+      "name_zh": "南迎宾圆形广场",
+      "center_blender_xy": [
+        -22.0,
+        -138.0
+      ]
+    },
+    {
+      "id": "P03",
+      "name_zh": "校园正大门（V形桁架/2025新门广场）",
+      "center_blender_xy": [
+        -18.0,
+        -218.0
+      ]
+    },
+    {
+      "id": "P04",
+      "name_zh": "“养大气 成大器”校训文化墙长廊",
+      "center_blender_xy": [
+        -83.5,
+        -92.0
+      ]
+    },
+    {
+      "id": "P05",
+      "name_zh": "西侧园林绿地与生态池塘",
+      "center_blender_xy": [
+        -135.0,
+        45.0
+      ]
+    },
+    {
+      "id": "P06",
+      "name_zh": "东侧滨江路与梅江河岸带（校外参照）",
+      "center_blender_xy": [
+        204.4,
+        257.5
+      ]
+    }
+  ]
+}

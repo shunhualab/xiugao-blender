@@ -1,0 +1,93 @@
+[
+  {
+    "id": "A09",
+    "samples": 96,
+    "style": "DLSS 5 Natural",
+    "passes": 1,
+    "file": "docs/gallery/A09.webp",
+    "width": 3840,
+    "height": 2160,
+    "sha256": "94a4f1931572a67c2c4ca89b7f27941a43c4d970ead3b28b907d67f60990e785",
+    "title": "从南望去",
+    "height_m": 112.0,
+    "lens_mm": 29.0
+  },
+  {
+    "id": "A32",
+    "samples": 96,
+    "style": "DLSS 5 Natural",
+    "passes": 1,
+    "file": "docs/gallery/A32.webp",
+    "width": 3840,
+    "height": 2160,
+    "sha256": "c24eb463978b98b06869e35e4e1535be0a5e7869283342620e2b5762a9675739",
+    "title": "校门以内",
+    "height_m": 72.0,
+    "lens_mm": 32.0
+  },
+  {
+    "id": "A26",
+    "samples": 96,
+    "style": "DLSS 5 Natural",
+    "passes": 1,
+    "file": "docs/gallery/A26.webp",
+    "width": 3840,
+    "height": 2160,
+    "sha256": "f9049d2ed7600d7b32f8b822fc07316c70778da7f128033a1a588ee91894d2dd",
+    "title": "五座院落",
+    "height_m": 240.0,
+    "lens_mm": 24.0
+  },
+  {
+    "id": "A30",
+    "samples": 96,
+    "style": "DLSS 5 Natural",
+    "passes": 1,
+    "file": "docs/gallery/A30.webp",
+    "width": 3840,
+    "height": 2160,
+    "sha256": "ea70e822515e9bde34ec4fe6a5141520c6c5a2ce0ddc5cffa100d187735170e3",
+    "title": "屋顶的光",
+    "height_m": 80.0,
+    "lens_mm": 34.0
+  },
+  {
+    "id": "A29",
+    "samples": 96,
+    "style": "DLSS 5 Natural",
+    "passes": 1,
+    "file": "docs/gallery/A29.webp",
+    "width": 3840,
+    "height": 2160,
+    "sha256": "e04fd93272a17afccf6c24078530392a76fc3c1f27e91bf7084ae2525b37284d",
+    "title": "看台与穹顶",
+    "height_m": 108.0,
+    "lens_mm": 29.0
+  },
+  {
+    "id": "A04",
+    "samples": 96,
+    "style": "DLSS 5 Natural",
+    "passes": 1,
+    "file": "docs/gallery/A04.webp",
+    "width": 3840,
+    "height": 2160,
+    "sha256": "fbfe646014f73947e5cf20366a73630766b180cd4d2edf72f0e5039824451014",
+    "title": "楼前逆光",
+    "height_m": 54.0,
+    "lens_mm": 33.0
+  },
+  {
+    "id": "A17",
+    "samples": 96,
+    "style": "DLSS 5 Natural",
+    "passes": 1,
+    "file": "docs/gallery/A17.webp",
+    "width": 3840,
+    "height": 2160,
+    "sha256": "5f8be0a703b9b4997795fc96c4d35e63f8a0e132e3e2a4eb53a9ffa82396ad1f",
+    "title": "梅江转弯处",
+    "height_m": 215.0,
+    "lens_mm": 24.0
+  }
+]

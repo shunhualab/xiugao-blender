@@ -1,0 +1,74 @@
+[
+  {
+    "id": "teaching_yellow_tile",
+    "hex": "#8B7B6C",
+    "blender_roughness": 0.55,
+    "blender_metallic": 0.0
+  },
+  {
+    "id": "teaching_red_roof",
+    "hex": "#834B46",
+    "blender_roughness": 0.68,
+    "blender_metallic": 0.0
+  },
+  {
+    "id": "tower_orange_roof",
+    "hex": "#D7773B",
+    "blender_roughness": 0.45,
+    "blender_metallic": 0.0
+  },
+  {
+    "id": "library_cyan_roof",
+    "hex": "#9EEAED",
+    "blender_roughness": 0.42,
+    "blender_metallic": 0.2
+  },
+  {
+    "id": "admin_white_wall",
+    "hex": "#E1E8E6",
+    "blender_roughness": 0.38,
+    "blender_metallic": 0.05
+  },
+  {
+    "id": "sign_red_accent",
+    "hex": "#9A8279",
+    "blender_roughness": 0.35,
+    "blender_metallic": 0.1
+  },
+  {
+    "id": "track_red_rubber",
+    "hex": "#805650",
+    "blender_roughness": 0.72,
+    "blender_metallic": 0.0
+  },
+  {
+    "id": "turf_green",
+    "hex": "#6D6E46",
+    "blender_roughness": 0.88,
+    "blender_metallic": 0.0
+  },
+  {
+    "id": "bleacher_yellow",
+    "hex": "#EA9601",
+    "blender_roughness": 0.36,
+    "blender_metallic": 0.0
+  },
+  {
+    "id": "covered_court_dark",
+    "hex": "#516D89",
+    "blender_roughness": 0.5,
+    "blender_metallic": 0.45
+  },
+  {
+    "id": "plaza_stone_paver",
+    "hex": "#D0D0CC",
+    "blender_roughness": 0.65,
+    "blender_metallic": 0.0
+  },
+  {
+    "id": "ginkgo_foliage",
+    "hex": "#7C6E14",
+    "blender_roughness": 0.68,
+    "blender_metallic": 0.0
+  }
+]
